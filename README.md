@@ -47,22 +47,6 @@ pnpm dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
 
-## 🌌 Let's meet in space (or on Earth) 🚀
-
-I'm always happy to discuss new projects, collaborations, or simply exchange creative ideas. Here's how to contact me:
-
-- **📧 Email**: [hello@adrielzimbril.com](mailto:hello@adrielzimbril.com)
-- **🌐 Website**: [https://www.adrielzimbril.com](https://www.adrielzimbril.com)
-- **🐦 Twitter**: [https://twitter.com/adrielzimbril](https://twitter.com/adrielzimbril)
-- **💼 LinkedIn**: [https://www.linkedin.com/in/adrielzimbrilcode](https://www.linkedin.com/in/adrielzimbrilcode)
-- **🐼 GitHub**: [https://github.com/adrielzimbril](https://github.com/adrielzimbril)
-
-### 🐼 Fun Facts
-
-- 🚀 Passionate about space exploration and technology
-- 🐼 Love pandas (and animals in general!)
-- 🎨 Creative at heart, whether in design or code
-- ☕ Addicted to coffee and complex technical challenges
 
 ## 🌟 Join the Adventure
 
@@ -72,12 +56,6 @@ If you like this project, feel free to:
 - 🐞 Report bugs
 - ✨ Suggest improvements
 - 🚀 Share with other enthusiasts
-
-## 💖 Support the Project
-
-If you find this project useful and would like to support its development, you can do so through these platforms:
-
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://go.adrielzimbril.com/gs)
 
 ## 🌐 Hosting
 
