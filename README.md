@@ -1,5 +1,4 @@
 # 🚀 Sunabase Landing Page
-> **Day 1/30 of the "Building 1 AI-Generated Landing Page Every Day" Challenge**
 
 ![preview](public/opengraph-image.png)
 
@@ -89,10 +88,3 @@ This project is 100% hosted on modern cloud infrastructure for maximum performan
 ## 📄 License
 
 This project is under the MIT license. Feel free to use it as a base for your own portfolio or project.
-
----
-
-**Developed with ❤️ by Adriel Zimbril**  
-_Product Designer & Fullstack Developer_  
-🚀 Digital Universe Explorer | 🐼 Panda Friend | 🎨 Passionate Creator
-# sunabase-landing
